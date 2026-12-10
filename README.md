@@ -1,22 +1,11 @@
-![Chancis — prediction tools, paper only](banner.png)
+![Building in public](banner.png)
 
-# Hi, I'm Chancis
+# Hey
 
-I build prediction tools and paper trading bots. I keep them honest.
+I build things and I learn in public.
 
-![Paper only](https://img.shields.io/badge/paper--only-blue)
-![Windows](https://img.shields.io/badge/Windows-app-0078D6)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB)
-![Houston](https://img.shields.io/badge/Houston-Texas-lightgrey)
+I'm open to all things — new ideas, new tools, new problems. If it's interesting, I want to try it. If it doesn't work, I say so and move on.
 
-**NBA Sight** — a Windows app that puts calibrated percentages next to real market prices for NBA player props. It's information, not picks. I measure every model against the market and print the gap, even when the gap says the market wins.
+No hype here. Just work, honest numbers, and whatever comes next.
 
-**Tennis and NHL** — the same idea for two more sports. The brains are built and scored. The hub that holds all three is the plan.
-
-**Paper trading** — a Kalshi combo bot, a stock trader, and a crypto tracker. All paper, no real money. The floor only ever goes up, and nothing goes live until I say so.
-
-I don't sell picks. I don't promise an edge. If a model is behind, the page says so.
-
-📍 Houston, Texas
-
-🔗 [paper-harness](https://github.com/Kaidsic/paper-harness) — the tilt harness that runs paper backtests on GitHub Actions.
+🔗 [paper-harness](https://github.com/Kaidsic/paper-harness)
